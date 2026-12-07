@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <base href="../">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Anna's House | Home</title>
+  <link rel="stylesheet" href="css/styles.css">
+  <link rel="stylesheet" href="css/mobile.css">
+  <script src="js/device-mobile.js"></script>
+</head>
+<body class="m">
+  <div class="page">
+    <div class="m-header-wrap">
+      <header class="m-header">
+        <button class="m-burger" id="mBurger" type="button" aria-expanded="false" aria-controls="mNav" aria-label="Open menu"><span></span><span></span><span></span></button>
+        <a class="m-logo" href="mobile/index.html"><img src="images/logo.png" alt="Anna's House" width="98" height="98"></a>
+        <a class="btn btn--teal btn--caps m-order" href="mobile/menu.html">Order</a>
+      </header>
+      <nav class="m-nav" id="mNav" aria-label="Main" hidden><a href="mobile/index.html" class="is-current" aria-current="page">Home</a><a href="mobile/menus.html">Menus</a><a href="mobile/waitlist.html">Waitlist</a><a href="mobile/menu.html">Order online</a><a href="mobile/careers.html">Careers</a></nav>
+    </div>
+    <main class="m-main">
+      <div class="m-hero">
+        <img src="images/hero.jpg" alt="Breakfast spread at Anna's House" width="440" height="272">
+        <a class="btn btn--green btn--caps" href="mobile/menu.html">Order here</a>
+      </div>
+      <div class="m-home__text">
+        <h1 class="m-h2 center">Saving the world from ordinary breakfast</h1>
+        <p class="m-text">Calling all foodies and breakfast enthusiasts! Anna’s House uses the freshest ingredients to craft menus that are inclusive of dietary needs and preferences. Delight in locally sourced ingredients and experience comfort in every bite. Visit one of our <a href="mobile/waitlist.html">restaurants near you</a>!</p>
+      </div>
+      <img class="m-home__img" src="images/interior.jpg" alt="Inside an Anna's House restaurant" width="440" height="300">
+      <div class="m-home__spacer"></div>
+    </main>
+    <footer class="m-footer">
+      <a href="mobile/index.html"><img class="m-footer__logo" src="images/logo-wide.png" alt="Anna's House: Food, Friends, Life" width="241" height="95"></a>
+      <div class="socials">
+        <a href="https://www.instagram.com/annashouseus/" aria-label="Instagram" target="_blank" rel="noopener"><i class="fa fa-brands">&#xf16d;</i></a>
+        <a href="https://www.facebook.com/annashouseus/" aria-label="Facebook" target="_blank" rel="noopener"><i class="fa fa-brands">&#xf39e;</i></a>
+        <a href="https://www.youtube.com/channel/UCjgsf6cb4n-7A7YKdlhx99g" aria-label="YouTube" target="_blank" rel="noopener"><i class="fa fa-brands">&#xf167;</i></a>
+        <a href="https://www.pinterest.com/annashouseus/" aria-label="Pinterest" target="_blank" rel="noopener"><i class="fa fa-brands">&#xf231;</i></a>
+      </div>
+      <p class="m-footer__demo">Student UX redesign concept for a class at Kendall College of Art and Design. Not the official Anna’s House website: ordering, sign-in and the waitlist are demos.</p>
+      <p class="m-footer__copy">© 2026 Anna’s House. All rights reserved.</p>
+      <a class="m-footer__switch" href="index.html">View desktop site</a>
+    </footer>
+  </div>
+  <!-- "You're near Anna's House" toast (Figma: Nearby waitlist toast mobile) -->
+  <div class="m-toast" id="mToast" role="dialog" aria-label="Join the waitlist nearby" hidden>
+    <span class="m-toast__handle" aria-hidden="true"></span>
+    <button class="m-toast__close js-toast-close" type="button" aria-label="Close">×</button>
+    <div class="m-toast__msg">
+      <img src="images/logo.png" alt="" width="48" height="48">
+      <div>
+        <p class="m-toast__title">You’re 0.3 mi from East Beltline 👋</p>
+        <p class="m-toast__wait"><i class="fa fa-solid" aria-hidden="true">&#xf3c5;</i>Current wait: ~20 min</p>
+        <p class="m-toast__sub">Save your spot before you walk in.</p>
+      </div>
+    </div>
+    <div class="m-toast__actions">
+      <a class="btn btn--green btn--caps js-toast-join" href="mobile/waitlist.html?join=Grand%20Rapids%3A%20East%20Beltline">Join waitlist</a>
+      <button class="m-toast__later js-toast-close" type="button">Not now</button>
+    </div>
+  </div>
+  <script src="js/mobile.js"></script>
+</body>
+</html>

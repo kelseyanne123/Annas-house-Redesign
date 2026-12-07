@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <base href="../">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Anna's House | Order Online</title>
+  <link rel="stylesheet" href="css/styles.css">
+  <link rel="stylesheet" href="css/mobile.css">
+  <script src="js/device-mobile.js"></script>
+</head>
+<body class="m">
+  <div class="page">
+    <div class="m-header-wrap">
+      <header class="m-header">
+        <button class="m-burger" id="mBurger" type="button" aria-expanded="false" aria-controls="mNav" aria-label="Open menu"><span></span><span></span><span></span></button>
+        <a class="m-logo" href="mobile/index.html"><img src="images/logo.png" alt="Anna's House" width="98" height="98"></a>
+        <a class="btn btn--teal btn--caps m-order" href="mobile/menu.html">Order</a>
+      </header>
+      <nav class="m-nav" id="mNav" aria-label="Main" hidden><a href="mobile/index.html">Home</a><a href="mobile/menus.html">Menus</a><a href="mobile/waitlist.html">Waitlist</a><a href="mobile/menu.html" class="is-current" aria-current="page">Order online</a><a href="mobile/careers.html">Careers</a></nav>
+    </div>
+    <main class="page order" style="padding:0">
+      <section class="m-ohero">
+        <h1 class="order__name">ANNAS HOUSE</h1>
+        <p class="order__info"><i class="fa fa-vellum">location-dot</i>&nbsp;&nbsp;2409 E Beltline Ave SE, Grand Rapids, MI 49546</p>
+        <p class="order__info"><i class="fa fa-regular">clock</i> <a href="mobile/waitlist.html">View hours</a><span style="display:inline-block;width:24px"></span><i class="fa fa-solid">phone-flip</i>&nbsp;&nbsp;<a href="tel:+16168472837">(616) 847-2837</a></p>
+        <button class="btn btn--white m-auth-btn" type="button" id="openAuth"><i class="fa fa-solid" aria-hidden="true">&#xf007;</i>Sign in / sign up</button>
+      </section>
+      <button class="cart m-cart" type="button" id="openCart" aria-label="Open cart">
+        <i class="fa fa-sharp">shopping-cart</i><span class="cart__badge" id="cartCount">1</span>
+      </button>
+      <div class="m-order-body">
+        <label class="search">
+          <i class="fa fa-pro" aria-hidden="true">magnifying-glass</i>
+          <input type="search" id="menuSearch" placeholder="Search" aria-label="Search menu items">
+        </label>
+        <ul class="cats" id="cats">
+      <li><button type="button" class="is-active">Local Favorites</button></li>
+      <li><button type="button">Shareables</button></li>
+      <li><button type="button">Classics and Combos</button></li>
+      <li><button type="button">Omelets &amp; Scrambles</button></li>
+      <li><button type="button">Benedicts</button></li>
+      <li><button type="button">Savory Favorites</button></li>
+      <li><button type="button">House Bowls</button></li>
+      <li><button type="button">Sweet Favorites</button></li>
+      <li><button type="button">Sandwiches</button></li>
+      <li><button type="button">Salads &amp; Wraps</button></li>
+    </ul>
+        <h2 class="order__title" id="popular">Most Popular</h2>
+        <div class="carousel" id="carousel">
+          <div class="carousel__track" id="track">
+        <button class="feat js-item" type="button" data-name="Potatoes" data-price="" data-img="images/popup-potatoes.jpg">
+          <img src="images/potatoes.jpg" alt="" width="189" height="262">
+          <span class="feat__text"><span class="feat__name">Potatoes</span><span class="feat__desc">Crispy, golden red skin potatoes seasoned and grilled with onions.</span></span>
+          <span class="feat__price"></span>
+        </button>
+        <button class="feat js-item" type="button" data-name="Biscuits and Gravy" data-price="$15.50" data-img="images/biscuits-and-gravy.jpg">
+          <img src="images/biscuits-and-gravy.jpg" alt="" width="189" height="262">
+          <span class="feat__text"><span class="feat__name">Biscuits and Gravy</span><span class="feat__desc">Two jumbo buttermilk biscuits smothered with house-made sausage gravy, served with two eggs.</span></span>
+          <span class="feat__price">$15.50</span>
+        </button>
+        <button class="feat js-item" type="button" data-name="The Traditionalist" data-price="$13.10" data-img="images/the-traditionalist.jpg">
+          <img src="images/the-traditionalist.jpg" alt="" width="189" height="262">
+          <span class="feat__text"><span class="feat__name">The Traditionalist</span><span class="feat__desc">Two eggs with your choice of meat, potatoes, &amp; toast.</span></span>
+          <span class="feat__price">$13.10</span>
+        </button>
+          </div>
+        </div>
+        <button class="arrow" type="button" id="prev" aria-label="Previous" hidden></button>
+        <button class="arrow" type="button" id="next" aria-label="Next" hidden></button>
+        <div class="dots" id="dots"><span class="is-active"></span><span></span><span></span></div>
+        <div class="pops" id="pops"></div>
+      </div>
+    </main>
+    <footer class="m-footer">
+      <a href="mobile/index.html"><img class="m-footer__logo" src="images/logo-wide.png" alt="Anna's House: Food, Friends, Life" width="241" height="95"></a>
+      <div class="socials">
+        <a href="https://www.instagram.com/annashouseus/" aria-label="Instagram" target="_blank" rel="noopener"><i class="fa fa-brands">&#xf16d;</i></a>
+        <a href="https://www.facebook.com/annashouseus/" aria-label="Facebook" target="_blank" rel="noopener"><i class="fa fa-brands">&#xf39e;</i></a>
+        <a href="https://www.youtube.com/channel/UCjgsf6cb4n-7A7YKdlhx99g" aria-label="YouTube" target="_blank" rel="noopener"><i class="fa fa-brands">&#xf167;</i></a>
+        <a href="https://www.pinterest.com/annashouseus/" aria-label="Pinterest" target="_blank" rel="noopener"><i class="fa fa-brands">&#xf231;</i></a>
+      </div>
+      <p class="m-footer__demo">Student UX redesign concept for a class at Kendall College of Art and Design. Not the official Anna’s House website: ordering, sign-in and the waitlist are demos.</p>
+      <p class="m-footer__copy">© 2026 Anna’s House. All rights reserved.</p>
+      <a class="m-footer__switch" href="menu.html">View desktop site</a>
+    </footer>
+  </div>
+  <!-- "You're near Anna's House" toast (Figma: Nearby waitlist toast mobile) -->
+  <div class="m-toast" id="mToast" role="dialog" aria-label="Join the waitlist nearby" hidden>
+    <span class="m-toast__handle" aria-hidden="true"></span>
+    <button class="m-toast__close js-toast-close" type="button" aria-label="Close">×</button>
+    <div class="m-toast__msg">
+      <img src="images/logo.png" alt="" width="48" height="48">
+      <div>
+        <p class="m-toast__title">You’re 0.3 mi from East Beltline 👋</p>
+        <p class="m-toast__wait"><i class="fa fa-solid" aria-hidden="true">&#xf3c5;</i>Current wait: ~20 min</p>
+        <p class="m-toast__sub">Save your spot before you walk in.</p>
+      </div>
+    </div>
+    <div class="m-toast__actions">
+      <a class="btn btn--green btn--caps js-toast-join" href="mobile/waitlist.html?join=Grand%20Rapids%3A%20East%20Beltline">Join waitlist</a>
+      <button class="m-toast__later js-toast-close" type="button">Not now</button>
+    </div>
+  </div>
+  <!-- Order pop-up -->
+  <div class="overlay" id="orderPopup" role="dialog" aria-modal="true" aria-labelledby="oName">
+    <div class="popup opop">
+      <button class="popup__close js-close" type="button" aria-label="Close">×</button>
+      <img class="opop__img" id="oImg" src="images/popup-potatoes.jpg" alt="" width="415" height="574">
+      <div class="opop__info">
+        <h2 class="opop__name" id="oName">Food item name</h2>
+        <p class="opop__price" id="oPrice">$19.99</p>
+        <form class="opop__opts" id="oForm"></form>
+        <div class="opop__controls">
+          <div class="qty">
+            <button type="button" class="qty__btn" id="qMinus" aria-label="Remove one">−</button>
+            <span class="qty__num" id="qNum">1</span>
+            <button type="button" class="qty__btn" id="qPlus" aria-label="Add one">+</button>
+          </div>
+          <button class="btn btn--teal" type="button" id="addToCart" style="width:128px;padding:10px">add to cart</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Log in / sign up pop-up -->
+  <div class="overlay" id="authPopup" role="dialog" aria-modal="true" aria-labelledby="authTitle">
+    <div class="popup auth">
+      <button class="popup__close js-close" type="button" aria-label="Close">×</button>
+      <img class="auth__logo" src="images/logo.png" alt="" width="82" height="82">
+      <h2 class="auth__title" id="authTitle">WELCOME BACK</h2>
+      <div class="auth__tabs" id="authTabs">
+        <span class="auth__pill"></span>
+        <button type="button" class="is-active" data-mode="login">log in</button>
+        <button type="button" data-mode="signup">sign up</button>
+      </div>
+      <form class="auth__form" id="authForm">
+        <p class="auth__demo">Demo only. Nothing you type here is saved or sent.</p>
+        <div class="field"><label for="aEmail">EMAIL</label><input id="aEmail" type="email" required autocomplete="email"></div>
+        <div class="field"><label for="aPass">PASSWORD</label><input id="aPass" type="password" required autocomplete="current-password"></div>
+        <a class="auth__forgot" href="#" id="forgot">forgot password?</a>
+        <button class="btn btn--teal auth__submit" type="submit" id="authSubmit">sign in</button>
+      </form>
+    </div>
+  </div>
+
+  <!-- Check out pop-up -->
+  <div class="overlay overlay--light" id="cartPopup" role="dialog" aria-modal="true" aria-labelledby="coTitle">
+    <div class="popup checkout">
+      <button class="popup__close js-close" type="button" aria-label="Close">×</button>
+      <h2 class="checkout__title" id="coTitle">CHECK OUT</h2>
+      <form class="checkout__form" id="coForm">
+        <div class="checkout__names">
+          <div class="field"><label for="coFirst">First Name</label><input id="coFirst" required autocomplete="given-name"></div>
+          <div class="field"><label for="coLast">Last Name</label><input id="coLast" required autocomplete="family-name"></div>
+        </div>
+        <div class="field"><label for="coAddr">Address</label><input id="coAddr" required autocomplete="street-address"></div>
+        <div class="field"><label for="coPay">Select payment option</label>
+          <select id="coPay" required>
+            <option value="" selected disabled>Choose an option</option>
+            <option>Pay at pickup</option><option>Credit or debit card</option><option>Gift card</option>
+          </select>
+        </div>
+        <div class="checkout__btns">
+          <button class="btn btn--green" type="submit" style="width:107px;height:34px">Submit</button>
+          <button class="btn btn--green" type="button" id="openSplit" style="width:108px;height:34px">Split check</button>
+        </div>
+      </form>
+      <div class="checkout__cart">
+        <ul class="checkout__items" id="coItems"></ul>
+        <div class="checkout__total"><span>Total</span><span id="coTotal">$19.99</span></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Split check pop-up -->
+  <div class="overlay overlay--light" id="splitPopup" role="dialog" aria-modal="true" aria-labelledby="spTitle">
+    <div class="popup split">
+      <button class="popup__close js-close" type="button" aria-label="Close">×</button>
+      <h2 class="split__title" id="spTitle">SPLIT CHECK</h2>
+      <p class="split__total">Total&nbsp;&nbsp;<span id="spTotal">$0.00</span></p>
+      <div class="split__controls">
+        <div class="split__ctl">
+          <span class="split__label">Number of guests</span>
+          <div class="qty split__guests">
+            <button type="button" class="qty__btn" id="spMinus" aria-label="Remove a guest">−</button>
+            <span class="qty__num" id="spCount">2</span>
+            <button type="button" class="qty__btn" id="spPlus" aria-label="Add a guest">+</button>
+          </div>
+        </div>
+        <div class="split__ctl">
+          <span class="split__label">Split by</span>
+          <div class="split__modes">
+            <button type="button" class="btn btn--white split__mode" data-mode="even">Evenly</button>
+            <button type="button" class="btn btn--green split__mode is-active" data-mode="item">By item</button>
+          </div>
+        </div>
+      </div>
+      <div class="split__guests-wrap"><div class="split__cols" id="spCols"></div></div>
+      <p class="split__note" id="spNote">Pick “By item” to choose who pays for each dish, or “Evenly” to split the total.</p>
+      <div class="split__btns">
+        <button class="btn btn--white split__back" type="button" id="spBack">Back</button>
+        <button class="btn btn--green" type="button" id="spSubmit" style="width:120px">Submit</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="js/menu-data.js"></script>
+  <script src="js/popup.js"></script>
+  <script src="js/menu.js"></script>
+  <script src="js/mobile.js"></script>
+</body>
+</html>
