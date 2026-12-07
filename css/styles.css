@@ -400,3 +400,7 @@ body { overflow-x: clip; }   /* clip (not hidden) so sticky elements keep workin
 .site-footer__demo, .m-footer__demo { font-size: 13px; line-height: 17px; color: var(--grey-dark); text-align: center; }
 .site-footer__demo { width: 760px; margin-top: -6px; }
 .auth__demo { font-size: 12px; line-height: 15px; color: var(--grey-dark); text-align: center; }
+
+/* iPhone Safari: keep search text left-aligned and plain */
+.search input { -webkit-appearance: none; appearance: none; text-align: left; border-radius: 0; }
+.search input::-webkit-search-decoration, .search input::-webkit-search-cancel-button { -webkit-appearance: none; }

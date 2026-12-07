@@ -13,7 +13,7 @@
         '<a class="n-careers" href="careers.html">Careers</a>' +
       '</nav>' +
       '<a class="site-header__logo" href="index.html"><img src="images/logo.png" alt="Anna\'s House" width="165" height="165"></a>' +
-      '<label class="search"><i class="fa fa-pro" aria-hidden="true">magnifying-glass</i>' +
+      '<label class="search"><i class="fa fa-pro" aria-hidden="true">&#xf002;</i>' +
         '<input type="search" placeholder="Search" aria-label="Search menu items"></label>' +
     '</header>';
 
