@@ -1,20 +1,23 @@
 // Shared header and footer, inserted into every page that has
 // <div data-include="header"></div> / <div data-include="footer"></div>.
-// Plain JavaScript, no server needed.
+// One header works at every size: a compact bar with a menu button on phones and
+// tablets, the full header with links and search on desktop (see css/site.css).
 (function () {
+  var page = location.pathname.split('/').pop() || 'index.html';
+  var links = [['index.html', 'Home'], ['menus.html', 'Menus'], ['waitlist.html', 'Waitlist'], ['menu.html', 'Order online'], ['careers.html', 'Careers']];
+  var link = function (l) {
+    return '<a href="' + l[0] + '"' + (l[0] === page ? ' class="is-current" aria-current="page"' : '') + '>' + l[1] + '</a>';
+  };
+
   var header =
-    '<header class="site-header">' +
-      '<div class="site-header__bar"></div>' +
-      '<a class="menu-toggle" href="menus.html" aria-label="Menu"><span></span><span></span><span></span></a>' +
-      '<nav class="nav" aria-label="Main">' +
-        '<a class="n-menus" href="menus.html">Menus</a>' +
-        '<a class="n-waitlist" href="waitlist.html">Waitlist</a>' +
-        '<a class="n-order" href="menu.html">Order online</a>' +
-        '<a class="n-careers" href="careers.html">Careers</a>' +
-      '</nav>' +
-      '<a class="site-header__logo" href="index.html"><img src="images/logo.png" alt="Anna\'s House" width="165" height="165"></a>' +
-      '<label class="search"><i class="fa fa-pro" aria-hidden="true">&#xf002;</i>' +
+    '<header class="site-header" id="siteHeader">' +
+      '<button class="menu-btn" id="menuBtn" type="button" aria-expanded="false" aria-controls="menuPanel" aria-label="Open menu"><span></span><span></span><span></span></button>' +
+      '<nav class="nav" aria-label="Main">' + links.slice(1).map(link).join('') + '</nav>' +
+      '<a class="site-logo" href="index.html"><img src="images/logo.png" alt="Anna\'s House" width="165" height="165"></a>' +
+      '<label class="search header-search"><i class="fa fa-solid" aria-hidden="true">&#xf002;</i>' +
         '<input type="search" placeholder="Search" aria-label="Search menu items"></label>' +
+      '<a class="btn btn--teal btn--caps header-order" href="menu.html">Order</a>' +
+      '<nav class="menu-panel" id="menuPanel" aria-label="Pages" hidden>' + links.map(link).join('') + '</nav>' +
     '</header>';
 
   var footer =

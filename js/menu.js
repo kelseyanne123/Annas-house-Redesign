@@ -3,20 +3,24 @@
   var $ = function (id) { return document.getElementById(id); };
   var page = document.querySelector('.page.order');
 
-  /* ---------- Carousel ---------- */
-  var track = $('track'), prev = $('prev'), next = $('next');
+  /* ---------- Most Popular carousel: swipe, or use the arrows (tablets and up) ---------- */
+  var carousel = $('carousel'), track = $('track'), prev = $('prev'), next = $('next');
   var dots = document.querySelectorAll('#dots span');
-  var STEP = 378 + 36;
-  var maxShift = function () { return Math.max(0, track.scrollWidth - $('carousel').clientWidth); };
-  var shift = 0;
-  function moveCarousel(dir) {
-    shift = Math.min(maxShift(), Math.max(0, shift + dir * STEP));
-    track.style.transform = 'translateX(' + (-shift) + 'px)';
-    var i = Math.round(shift / STEP);
-    dots.forEach(function (d, n) { d.classList.toggle('is-active', n === i); });
+  function step() {
+    var c = track.querySelector('.feat');
+    return c ? c.offsetWidth + (parseFloat(getComputedStyle(track).columnGap) || 16) : 300;
   }
-  prev.addEventListener('click', function () { moveCarousel(-1); });
-  next.addEventListener('click', function () { moveCarousel(1); });
+  function syncCarousel() {
+    var i = Math.round(carousel.scrollLeft / step());
+    dots.forEach(function (d, n) { d.classList.toggle('is-active', n === Math.min(i, dots.length - 1)); });
+    prev.disabled = carousel.scrollLeft <= 2;
+    next.disabled = carousel.scrollLeft + carousel.clientWidth >= carousel.scrollWidth - 2;
+  }
+  prev.addEventListener('click', function () { carousel.scrollBy({ left: -step(), behavior: 'smooth' }); });
+  next.addEventListener('click', function () { carousel.scrollBy({ left: step(), behavior: 'smooth' }); });
+  carousel.addEventListener('scroll', syncCarousel, { passive: true });
+  window.addEventListener('resize', syncCarousel);
+  syncCarousel();
 
   /* ---------- Every category on the page; the category tabs jump to their section ---------- */
   var pops = $('pops');
@@ -26,11 +30,11 @@
 
   function card(it) {
     return '<button class="pop js-item" type="button" data-name="' + attr(it.name) + '" data-price="' + attr(it.price) +
-      '" data-img="' + attr(it.img) + '" data-desc="' + attr(it.desc) + '">' +
+      '" data-img="' + attr(it.img) + '" data-desc="' + attr(it.desc) + '"><span class="pop__in">' +
       '<img src="' + attr(it.img) + '" alt="" width="220" height="151" loading="lazy">' +
       '<span class="pop__text"><span class="pop__name">' + esc(it.name) + '</span>' +
       '<span class="pop__desc">' + esc(it.desc) + '</span></span>' +
-      '<span class="pop__price">' + esc(it.price) + '</span></button>';
+      '<span class="pop__price">' + esc(it.price) + '</span></span></button>';
   }
 
   // "Local Favorites" is the Most Popular carousel; every other category gets its own section.

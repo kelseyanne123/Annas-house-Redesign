@@ -2,32 +2,27 @@
 <html lang="en">
 <head>
   <meta charset="utf-8">
-  <meta name="viewport" content="width=1440">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Anna's House | Waitlist</title>
-  <link rel="stylesheet" href="css/styles.css">
-  <script src="js/device.js"></script>
+  <link rel="stylesheet" href="css/site.css">
 </head>
-<body>
-  <div class="page">
-    <div data-include="header"></div>
-
+<body class="page-waitlist">
+  <div data-include="header"></div>
+  <main class="page-main">
     <section class="banner banner--short" style="background-image:url('images/menu-header.jpg')">
       <h1>JOIN THE WAITLIST</h1>
       <p>Skip the wait: get in line before you leave the house.</p>
     </section>
-
-    <main class="band waitlist">
-      <div class="wrap">
-        <div class="waitlist__intro">
-          <h2 class="h-section">Find your nearest Anna’s House</h2>
-          <p class="body-text">Anna’s House doesn’t take reservations, but you can save your spot. Choose your location, tell us how many are in your party, and we’ll text you when your table is almost ready.</p>
-        </div>
-        <label class="search">
-          <i class="fa fa-pro" aria-hidden="true">&#xf002;</i>
-          <input type="search" id="locSearch" placeholder="Search" aria-label="Search locations by city or address">
-        </label>
-
-        <div class="loc-grid" id="locGrid">
+    <div class="wrap page-content">
+      <div class="waitlist-intro">
+        <h2 class="h-section">Find your nearest Anna’s House</h2>
+        <p class="body-text">Anna’s House doesn’t take reservations, but you can save your spot. Choose your location, tell us how many are in your party, and we’ll text you when your table is almost ready.</p>
+      </div>
+      <label class="search waitlist-search">
+        <i class="fa fa-solid" aria-hidden="true">&#xf002;</i>
+        <input type="search" id="locSearch" placeholder="Search by city or address" aria-label="Search locations by city or address">
+      </label>
+      <div class="loc-grid" id="locGrid">
           <article class="card loc" data-name="Grand Rapids: East Beltline">
             <h3 class="h-card">Grand Rapids: East Beltline</h3>
             <div class="loc__rows">
@@ -145,13 +140,11 @@
             </div>
             <button class="btn btn--green btn--caps js-join" type="button">Order here</button>
           </article>
-        </div>
       </div>
-    </main>
-
-    <div data-include="footer"></div>
-  </div>
-
+      <p class="empty-msg" id="locEmpty" hidden>No locations match that search.</p>
+    </div>
+  </main>
+  <div data-include="footer"></div>
   <!-- Join the waitlist pop-up -->
   <div class="overlay" id="wlPopup" role="dialog" aria-modal="true" aria-labelledby="wlTitle">
     <div class="popup auth">
@@ -159,7 +152,7 @@
       <img class="auth__logo" src="images/logo.png" alt="" width="82" height="82">
       <h2 class="auth__title" id="wlTitle">JOIN THE WAITLIST</h2>
       <p class="auth__sub" id="wlLocation">Anna’s House Grand Rapids: East Beltline</p>
-      <form class="auth__form" id="wlForm" style="margin-top:10px">
+      <form class="auth__form" id="wlForm">
         <p class="auth__demo">Demo only. Nothing you type here is saved or sent.</p>
         <div class="field"><label for="wlName">NAME</label><input id="wlName" name="name" required autocomplete="name"></div>
         <div class="field"><label for="wlPhone">PHONE (FOR A TEXT WHEN YOUR TABLE IS READY)</label><input id="wlPhone" name="phone" type="tel" required autocomplete="tel"></div>
@@ -169,7 +162,7 @@
             <option>1</option><option>2</option><option>3</option><option>4</option><option>5</option><option>6</option><option>7</option><option>8+</option>
           </select>
         </div>
-        <button class="btn btn--green btn--caps auth__submit" type="submit" style="width:160px;margin-top:22px">join now</button>
+        <button class="btn btn--green btn--caps auth__submit" type="submit">join now</button>
       </form>
     </div>
   </div>
@@ -177,5 +170,6 @@
   <script src="js/layout.js"></script>
   <script src="js/popup.js"></script>
   <script src="js/waitlist.js"></script>
+  <script src="js/site.js"></script>
 </body>
 </html>

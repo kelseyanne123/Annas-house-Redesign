@@ -5,16 +5,24 @@ A UX redesign concept of the Anna's House breakfast restaurant website, made for
 
 ## Pages
 
-| Desktop | Mobile | What it is |
-| --- | --- | --- |
-| `index.html` | `mobile/index.html` | Home |
-| `menu.html` | `mobile/menu.html` | Order online: every category on one page, order pop-up, cart, check out, split check, sign in |
-| `menus.html` | `mobile/menus.html` | Full menu with the menu key and section tabs |
-| `careers.html` | `mobile/careers.html` | Careers |
-| `waitlist.html` | `mobile/waitlist.html` | Locations, search and the Join the waitlist pop-up |
+| Page | What it is |
+| --- | --- |
+| `index.html` | Home |
+| `menu.html` | Order online: every category on one page, order pop-up, cart, check out, split check, sign in |
+| `menus.html` | Full menu with the menu key and section tabs |
+| `careers.html` | Careers |
+| `waitlist.html` | Locations, search and the Join the waitlist pop-up |
 
-The desktop and mobile versions switch automatically. Below 768px wide (or on a phone), a desktop page opens its mobile version. At 768px or wider, a mobile page goes back to desktop.
+The site is fully responsive: one set of pages that resizes smoothly from desktop to tablet to phone.
+
+| Width | Layout |
+| --- | --- |
+| 1280px and up (desktop) | Full header with links and search; 3-column grids; order page category list on the left |
+| 768–1279px (tablet) | Compact header pinned to the top with a menu button; 2-column grids |
+| Under 768px (phone) | One column; sideways-swiping rows; floating cart; "near you" waitlist toast |
+
+Old links to `mobile/…` pages still work and open the same page.
 
 ## Built with
 
-Plain HTML, CSS and JavaScript, with no build step. Fonts are Figtree and Source Sans 3 from Google Fonts, with free Font Awesome icons.
+Plain HTML, CSS (`css/site.css`) and JavaScript, with no build step. Fonts are Figtree and Source Sans 3 from Google Fonts, with free Font Awesome icons.
